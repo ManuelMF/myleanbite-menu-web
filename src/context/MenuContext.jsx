@@ -23,6 +23,7 @@ const initialState = {
 function menuReducer(state, action) {
   switch (action.type) {
     case "SET_MENU":
+      console.log("🚀 ~ menuReducer ~ action.payload:", action.payload);
       return { ...state, menu: action.payload };
 
     case "UPDATE_PRODUCT_ORDER": {
